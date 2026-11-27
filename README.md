@@ -1,96 +1,48 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
+# Letian Sun · 孙乐天
 
-![Academic Pages template example](images/homepage.png "Academic Pages template example")
+独立维护的中英文学术主页与公开简历。
 
-# Getting Started
+- 主页：<https://letiansun.github.io/>
+- 中文：<https://letiansun.github.io/zh/>
+- 完整履历：<https://letiansun.github.io/cv/>
+- 中文履历：<https://letiansun.github.io/zh/cv/>
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your public repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+## 更新内容
 
-See more info at https://academicpages.github.io/
+只需先修改 `content/cv.json`：教育、实习、论文、项目、荣誉、技能和联系方式都在这里。每条内容同时维护 `en` 和 `zh`，避免两个版本不一致。更新 `updated` 日期，然后生成页面和公开 PDF：
 
-## Running locally
-
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
-
-1. Clone the repository and made updates as detailed above.
-
-### Using a different IDE
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
-    ```bash
-    sudo apt update && sudo apt upgrade -y
-    ```
-    then try run `sudo apt install ruby-dev ruby-bundler nodejs` again.
-
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-
-    If you see file permission error like `Fetching bundler-2.6.3.gem ERROR:  While executing gem (Gem::FilePermissionError) You don't have write permissions for the /var/lib/gems/3.2.0 directory.` or `Bundler::PermissionError: There was an error while trying to write to /usr/local/bin.`
-    Install Gems Locally (Recommended):
-    ```bash
-    bundle config set --local path 'vendor/bundle'
-    ```
-    then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and `.bundle`.
-
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
-    You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
-
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-You can build and execute the container by running the following command in the repository:
-
-```bash
-chmod -R 777 .
-docker compose up
+```sh
+python3 -m pip install -r requirements.txt
+python3 scripts/build.py
+python3 scripts/build_pdf.py
 ```
 
-You should now be able to access the website from `localhost:4000`.
+PDF 生成默认使用 macOS 的华文黑体，并嵌入字体。其他系统请通过 `CV_FONT_REGULAR` 和 `CV_FONT_BOLD` 指定支持中文的 TrueType 字体路径。HTML 构建只使用 Python 标准库，不需要 Node、Ruby 或 Jekyll。
 
-### Using the DevContainer in VS Code
+生成结果需要一并提交：`index.html`、`zh/`、`cv/`、`files/`、`sitemap.xml` 等。GitHub Pages 从 `master` 分支根目录发布，`.nojekyll` 保证按静态文件部署。
 
-If you are using [Visual Studio Code](https://code.visualstudio.com/) you can use the [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers) that comes with this Repository. Normally VS Code detects that a development coontainer configuration is available and asks you if you want to use the container. If this doesn't happen you can manually start the container by **F1->DevContainer: Reopen in Container**. This restarts your VS Code in the container and automatically hosts your academic page locally on http://localhost:4000. All changes will be updated live to that page after a few seconds.
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1
+```
 
-# Maintenance
+打开 <http://127.0.0.1:8765/> 预览，检查中英文、手机布局、项目展开、打印与 PDF 下载，再提交并推送到 `master`。
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+## 文件管理
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+| 文件 | 用途 |
+|---|---|
+| `content/cv.json` | 中英文统一内容源 |
+| `scripts/build.py` | 生成主页、履历页、旧链接跳转和站点地图 |
+| `scripts/build_pdf.py` | 生成两种语言的公开 PDF |
+| `assets/site.css`、`assets/site.js` | 页面样式与菜单、语言切换、打印行为 |
+| `assets/portrait.jpg` | 个人照片，可用同名图片替换 |
+| `files/Letian_Sun_CV_EN.pdf` | 英文公开简历 |
+| `files/Letian_Sun_CV_ZH.pdf` | 中文公开简历 |
 
-## Bugfixes and enhancements
+公开版只包含邮箱，不包含电话、家庭住址、微信二维码或原始私人 CV。请勿把含私人信息的文件添加到公开仓库。
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+研究内容以本人确认的履历为准。论文尚未提供 DOI 或论文文件时，不添加空的下载按钮；新增正式链接后可填写 `publications[].url`。
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+## 来源与许可
 
----
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
-
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+此仓库属于 LETIANSUN，GitHub 上不是 fork。2026 年 11 月已将原 Academic Pages 模板改为独立的静态网站，保留原站点地址和 Git 历史；模板示例、占位资料与 Jekyll 依赖已移除。此前版本仍可通过 Git 历史查看。原有 MIT 许可及版权声明保留在 `LICENSE` 中。

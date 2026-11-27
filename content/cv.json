@@ -1,0 +1,362 @@
+{
+  "updated": "2026-11-27",
+  "name": {
+    "en": "Letian Sun",
+    "zh": "孙乐天"
+  },
+  "email": "sltjack12@163.com",
+  "github": "https://github.com/LETIANSUN",
+  "site": "https://letiansun.github.io",
+  "role": {
+    "en": "MPhil Researcher · The University of Hong Kong",
+    "zh": "香港大学 · MPhil 研究生"
+  },
+  "lab": "Safe Autonomy and Interactive Learning (SAIL) Lab",
+  "intro": {
+    "en": "I study robot manipulation, embodied intelligence, and safe autonomous systems at HKU’s SAIL Lab, supervised by Chen Sun. My work connects robot learning with the practical challenges of perception, navigation, and control.",
+    "zh": "我在香港大学 SAIL Lab 攻读 MPhil，导师为 Chen Sun。研究兴趣包括机器人操作、具身智能、安全自主系统与交互式学习，关注从感知、导航到控制的实际机器人系统。"
+  },
+  "education": [
+    {
+      "institution": {
+        "en": "The University of Hong Kong",
+        "zh": "香港大学"
+      },
+      "degree": {
+        "en": "MPhil · Data and Systems Engineering",
+        "zh": "数据与系统工程 · MPhil（研究型）"
+      },
+      "date": {
+        "en": "Sep 2026 - Present",
+        "zh": "2026.09 - 至今"
+      },
+      "detail": {
+        "en": "Supervisor: Chen Sun · SAIL Lab",
+        "zh": "导师：Chen Sun · SAIL Lab"
+      }
+    },
+    {
+      "institution": {
+        "en": "Beijing Institute of Technology",
+        "zh": "北京理工大学"
+      },
+      "degree": {
+        "en": "B.Eng. · Autonomous Navigation and Control",
+        "zh": "自动导航控制与决策 · 本科"
+      },
+      "date": {
+        "en": "Sep 2022 - Jun 2026",
+        "zh": "2022.09 - 2026.06"
+      },
+      "detail": {
+        "en": "Rank: 9/47",
+        "zh": "专业排名：9/47"
+      }
+    }
+  ],
+  "interests": [
+    {
+      "title": {
+        "en": "Robot learning",
+        "zh": "机器人学习"
+      },
+      "text": {
+        "en": "Robot manipulation, vision-language-action models, and parameter-efficient adaptation.",
+        "zh": "机器人操作、视觉语言动作模型与参数高效微调。"
+      },
+      "tags": "VLA · LoRA · Reinforcement learning",
+      "icon": "learning"
+    },
+    {
+      "title": {
+        "en": "Autonomous systems",
+        "zh": "自主机器人系统"
+      },
+      "text": {
+        "en": "LiDAR-IMU state estimation, indoor navigation, and control on real robot platforms.",
+        "zh": "激光雷达与 IMU 状态估计、室内导航及真实机器人平台控制。"
+      },
+      "tags": "Point-LIO · ROS 2 · Nav2",
+      "icon": "navigation"
+    },
+    {
+      "title": {
+        "en": "Safe decision-making",
+        "zh": "安全决策与调度"
+      },
+      "text": {
+        "en": "Resource-constrained scheduling and executable models for learning-based decisions.",
+        "zh": "资源受限调度，以及面向学习策略的可执行约束模型。"
+      },
+      "tags": "Petri nets · Scheduling · Control",
+      "icon": "decision"
+    }
+  ],
+  "publications": [
+    {
+      "title": "A Timed Colored Petri Net-Constrained Reinforcement Learning Framework for Warehouse AGV Scheduling",
+      "authors": "Letian Sun, Guoshun Cai, Saide Zhu, Chen Sun",
+      "venue": "CICAI 2026",
+      "status": {
+        "en": "Accepted",
+        "zh": "已录用"
+      },
+      "year": "2026",
+      "text": {
+        "en": "A PN-DQN framework using timed colored Petri nets as an executable constraint layer for online warehouse dispatching.",
+        "zh": "提出 PN-DQN 框架，以着色时间 Petri 网作为在线仓储调度策略的可执行约束层。"
+      },
+      "url": ""
+    },
+    {
+      "title": "Holographic Feedback Controlled Micro-Stereolithography for Constructing Microstructures with Tuned Mechanical Property",
+      "authors": "Xinyi Dong, Yanfeng Zhao, Letian Sun et al.",
+      "venue": "ISAS 2024",
+      "status": {
+        "en": "Best Paper",
+        "zh": "最佳论文"
+      },
+      "year": "2024",
+      "text": {
+        "en": "Real-time holographic feedback for locally tunable microstructures, with dynamic DMD mask correction in Python.",
+        "zh": "通过实时全息反馈调控微结构局部力学性能，并使用 Python 实现动态 DMD 掩模校正。"
+      },
+      "url": "https://doi.org/10.1109/ISAS61044.2024.10552462"
+    }
+  ],
+  "internship": {
+    "company": {
+      "en": "Ant Group Digital Technology",
+      "zh": "蚂蚁集团数字科技"
+    },
+    "role": {
+      "en": "Robotics Algorithm / Engineering Intern",
+      "zh": "具身智能算法实习生"
+    },
+    "date": {
+      "en": "Nov 2025 - Jun 2026",
+      "zh": "2025.11 - 2026.06"
+    },
+    "tracks": [
+      {
+        "title": {
+          "en": "Localization & navigation",
+          "zh": "定位与导航"
+        },
+        "bullets": {
+          "en": [
+            "Evaluated Livox Mid-360 SLAM pipelines and designed coarse initialization with local ICP registration.",
+            "Contributed to the ROS 1 to ROS 2 / Nav2 migration, refactoring map, tf, scan, and odom pipelines and addressing navigation oscillation."
+          ],
+          "zh": [
+            "评估 Livox Mid-360 的 SLAM 方案，设计人工粗定位与局部 ICP 精配准相结合的重定位流程。",
+            "参与 ROS 1 向 ROS 2 / Nav2 迁移，重构 map、tf、scan、odom 数据链路，处理导航中的运动震荡问题。"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Dual-arm learning systems",
+          "zh": "双臂机器人与学习系统"
+        },
+        "bullets": {
+          "en": [
+            "Processed XArm6 multimodal data and aligned joint-state and camera formats with ALOHA-style model inputs.",
+            "Set up a VLA inference environment and configured LoRA fine-tuning within available hardware constraints."
+          ],
+          "zh": [
+            "处理双臂 XArm6 多模态数据，完成关节状态和相机数据与 ALOHA 风格模型输入的格式对齐。",
+            "搭建 VLA 模型非实机推理环境，配置 LoRA 参数高效微调以适配现有硬件。"
+          ]
+        }
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "unitree-g1",
+      "title": {
+        "en": "Indoor navigation on Unitree G1",
+        "zh": "Unitree G1 室内自主导航"
+      },
+      "kind": {
+        "en": "Undergraduate thesis · 2026",
+        "zh": "本科毕业设计 · 2026"
+      },
+      "tags": "Humanoid robotics · Point-LIO · Planning",
+      "summary": {
+        "en": "From 3D perception to smoother real-world navigation on a humanoid robot.",
+        "zh": "从三维环境感知到人形机器人的平滑导航。"
+      },
+      "bullets": {
+        "en": [
+          "Built tightly coupled LiDAR-IMU estimation and 3D mapping with Point-LIO.",
+          "Converted point clouds into 2D occupancy maps using voxel filtering, DBSCAN, and projection.",
+          "Designed discrete waypoint tracking with velocity smoothing for more continuous motion."
+        ],
+        "zh": [
+          "使用 Point-LIO 构建激光雷达与 IMU 紧耦合状态估计和三维地图。",
+          "通过体素滤波、DBSCAN 去噪及平面投影，将点云转换为二维占据栅格。",
+          "设计离散路径点跟踪与速度平滑方法，改善机器人运动连续性。"
+        ]
+      }
+    },
+    {
+      "id": "qcar",
+      "title": {
+        "en": "Perception & control on QCar",
+        "zh": "QCar 感知、导航与控制"
+      },
+      "kind": {
+        "en": "Research project · 2024 - 2025",
+        "zh": "科研项目 · 2024 - 2025"
+      },
+      "tags": "ROS · Sensor fusion · MPC / TEB",
+      "summary": {
+        "en": "An integrated perception, localization, and planning pipeline for autonomous navigation.",
+        "zh": "集感知、定位、规划于一体的自主导航流水线。"
+      },
+      "bullets": {
+        "en": [
+          "Integrated LiDAR and RGB-D sensing with Kalman filtering in ROS Noetic.",
+          "Combined AMCL, occupancy mapping, MPC, and TEB local planning.",
+          "Evaluated obstacle avoidance and behavior-tree task execution in Gazebo scenarios."
+        ],
+        "zh": [
+          "在 ROS Noetic 中融合 LiDAR、RGB-D 感知与卡尔曼滤波。",
+          "集成 AMCL、占据地图、MPC 与 TEB 局部规划。",
+          "在 Gazebo 场景中评估避障与行为树任务执行。"
+        ]
+      }
+    },
+    {
+      "id": "warehouse",
+      "title": {
+        "en": "Learning to schedule warehouse AGVs",
+        "zh": "仓储 AGV 学习与调度"
+      },
+      "kind": {
+        "en": "Research project · 2025 - Present",
+        "zh": "科研项目 · 2025 - 至今"
+      },
+      "tags": "Petri nets · Reinforcement learning · Simulation",
+      "summary": {
+        "en": "Executable process models and learning-based dispatching under shared resource constraints.",
+        "zh": "共享资源约束下的可执行流程模型与学习调度。"
+      },
+      "bullets": {
+        "en": [
+          "Modeled order generation, loading, AGV transport, and packaging with timed colored Petri nets.",
+          "Integrated DQN with the simulator to study dispatching under stochastic order arrivals.",
+          "Built a cross-scenario evaluation pipeline for scheduling policies."
+        ],
+        "zh": [
+          "使用着色时间 Petri 网建模订单生成、装载、AGV 运输与包装流程。",
+          "将 DQN 与仿真器结合，研究随机订单到达下的调度。",
+          "构建跨场景的调度策略评估流水线。"
+        ]
+      }
+    }
+  ],
+  "additional_projects": [
+    {
+      "title": {
+        "en": "Radar emitter classification",
+        "zh": "雷达辐射源分类"
+      },
+      "text": {
+        "en": "Team leader · Signal preprocessing, clustering, and a CNN-Transformer classification pipeline.",
+        "zh": "团队负责人 · 信号预处理、聚类与 CNN-Transformer 分类流水线。"
+      }
+    },
+    {
+      "title": {
+        "en": "Magnetically actuated microrobots",
+        "zh": "磁驱动微纳机器人"
+      },
+      "text": {
+        "en": "Team leader · 2024 - 2025 · Electromagnetic actuation, OpenCV visual servoing, and Kalman-based state prediction.",
+        "zh": "团队负责人 · 2024 - 2025 · 电磁驱动、OpenCV 视觉伺服与基于卡尔曼滤波的状态预测。"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "title": {
+        "en": "Best Paper Award",
+        "zh": "最佳论文奖"
+      },
+      "detail": {
+        "en": "ICAIS & ISAS · 2024",
+        "zh": "ICAIS & ISAS · 2024"
+      }
+    },
+    {
+      "title": {
+        "en": "Meritorious Winner",
+        "zh": "MCM 一等奖"
+      },
+      "detail": {
+        "en": "Mathematical Contest in Modeling · 2025",
+        "zh": "美国大学生数学建模竞赛 · 2025"
+      }
+    },
+    {
+      "title": {
+        "en": "National First Prize",
+        "zh": "全国一等奖"
+      },
+      "detail": {
+        "en": "China Intelligent Robot Combat and Competition · 2024",
+        "zh": "中国智能机器人格斗及竞技大赛 · 2024"
+      }
+    },
+    {
+      "title": {
+        "en": "Gold Award",
+        "zh": "金奖"
+      },
+      "detail": {
+        "en": "21st Century Cup Entrepreneurship Competition · 2024",
+        "zh": "第二十一届“世纪杯”学生创业竞赛 · 2024"
+      }
+    }
+  ],
+  "other_awards": {
+    "en": "Provincial second prizes in the China International College Students’ Innovation Competition and Jingcai Daqchuang (2024); third prize in iCAN (2024); BIT first-class academic scholarship once and second-class scholarship three times. Huarui Century Scholarship and Air-Ground Intelligent Equipment Scholarship (2026).",
+    "zh": "中国国际大学生创新大赛省级二等奖、京彩大创省级二等奖（2024）；iCAN 三等奖（2024）；北京理工大学一等学业奖学金 1 次、二等学业奖学金 3 次。 华瑞世纪奖学金、陆空智能装备专项奖学金（2026）。"
+  },
+  "skills": [
+    {
+      "title": {
+        "en": "Programming & systems",
+        "zh": "编程与系统"
+      },
+      "items": "Python · C++ · MATLAB · Linux · Git"
+    },
+    {
+      "title": {
+        "en": "Robotics",
+        "zh": "机器人"
+      },
+      "items": "ROS / ROS 2 · Nav2 · Gazebo · RViz · Point-LIO"
+    },
+    {
+      "title": {
+        "en": "Learning & perception",
+        "zh": "学习与感知"
+      },
+      "items": "PyTorch · Reinforcement learning · LoRA · ICP · Kalman filtering"
+    },
+    {
+      "title": {
+        "en": "Languages",
+        "zh": "语言"
+      },
+      "items": {
+        "en": "Chinese (native) · English (IELTS 7.0)",
+        "zh": "中文（母语）· 英语（雅思 7.0）"
+      }
+    }
+  ]
+}
